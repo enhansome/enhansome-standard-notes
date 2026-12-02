@@ -1402,8 +1402,8 @@
                 "id": 147922113,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-25T08:01:58Z",
-                "open_issues": 16,
+                "last_commit": "2026-12-01T21:04:44Z",
+                "open_issues": 15,
                 "owner": "wormi4ok",
                 "repo": "evernote2md",
                 "stars": 1114,
@@ -1664,11 +1664,11 @@
             "id": 504488350,
             "language": "TypeScript",
             "license": "GPL-3.0",
-            "last_commit": "2026-10-05T17:35:25Z",
+            "last_commit": "2026-12-02T14:12:16Z",
             "open_issues": 70,
             "owner": "standardnotes",
             "repo": "server",
-            "stars": 487,
+            "stars": 488,
             "topics": []
           },
           "first_seen": "2026-09-24T05:29:34.614Z"
@@ -1708,7 +1708,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T16:40:54.717Z",
+    "last_updated": "2026-12-02T22:06:26.008Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of tools and information relating to Standard Notes.",
